@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34723.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Textäventyr", "Textäventyr\Textäventyr.csproj", "{134907ED-65DC-45A9-8535-D74F6F51D694}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{134907ED-65DC-45A9-8535-D74F6F51D694}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{134907ED-65DC-45A9-8535-D74F6F51D694}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{134907ED-65DC-45A9-8535-D74F6F51D694}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{134907ED-65DC-45A9-8535-D74F6F51D694}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6B41537E-E69E-4E33-A69D-B7DDC1E8AAB9}
+	EndGlobalSection
+EndGlobal
